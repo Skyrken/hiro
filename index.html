@@ -12,7 +12,7 @@
 <meta property="og:site_name" content="Hiro">
 <meta property="og:title" content="Hiro – jobb, när båda vill">
 <meta property="og:description" content="Du swipar jobb. Rekryteraren swipar dig. Säger båda ja öppnas chatten.">
-<meta property="og:image" content="https://hiro.se/assets/og.png">
+<meta property="og:image" content="https://hiro.se/assets/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="sv_SE">
@@ -21,337 +21,336 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/site.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&amp;family=Instrument+Serif&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=4">
 </head>
 <body>
-<div class="root">
+<div class="page">
 
-<section class="hero live" id="top" aria-label="Hiro">
-  <div class="half l live" aria-hidden="true">
-    <div class="fl la d1" style="width: 90%; height: 70%; left: -20%; top: -6%"></div>
-    <div class="fl lb d2" style="width: 80%; height: 62%; right: -26%; top: 36%"></div>
-    <div class="fl lc d3" style="width: 90%; height: 56%; left: 4%; bottom: -22%"></div>
-    <div class="fl ld d1" style="width: 50%; height: 40%; left: 40%; top: 10%"></div>
-    <svg class="grain"><filter id="hiroGrain"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"></feTurbulence><feColorMatrix type="saturate" values="0"></feColorMatrix></filter><rect width="100%" height="100%" filter="url(#hiroGrain)"></rect></svg>
+<!-- Toppen. Två likadana lager: det vita underst och det ultravioletta ovanpå,
+     klippt vid sömmen. Allt innehåll finns i båda, så att det byter färg i
+     stället för att försvinna när sömmen glider. Kopian är aria-hidden. -->
+<section class="hero" id="top" aria-label="Hiro">
+  <div class="layer">
+    <header class="nav">
+      <a class="brand" href="#top" tabindex="-1" aria-hidden="true">Hiro.</a>
+      <nav aria-label="Huvudmeny">
+        <a class="wide" href="#soker">Söker jobb</a>
+        <a class="wide" href="#rekryterar">Rekryterar</a>
+        <a class="wide" href="#priser">Priser</a>
+        <a class="wide" href="#vi">Vi</a>
+        <a class="btn small" href="https://app.hiro.se/">Öppna Hiro</a>
+      </nav>
+    </header>
+    <h1 class="slogan">Jobb, när båda vill.</h1>
+    <div class="side left" aria-hidden="true"><p>Du swipar jobb.</p><a class="btn" tabindex="-1" href="https://app.hiro.se/registrera/jobbsokare">Jag söker jobb</a></div>
+    <div class="side right"><p>Du swipar kandidater.</p><a class="btn" href="https://app.hiro.se/registrera/rekryterare">Jag rekryterar</a></div>
   </div>
-  <div class="half r live" aria-hidden="true">
-    <div class="fl ia d2" style="width: 90%; height: 70%; left: -30%; top: 20%"></div>
-    <div class="fl ib d1" style="width: 90%; height: 70%; right: -30%; top: -24%"></div>
-    <div class="fl ic d3" style="width: 70%; height: 60%; right: -10%; bottom: -20%"></div>
-    <svg class="grain"><rect width="100%" height="100%" filter="url(#hiroGrain)"></rect></svg>
-  </div>
-
-  <header class="top">
-    <a class="brand" href="#top" aria-label="Hiro, till toppen">
-      <span class="wm live">Hi<span class="ro">ro<span class="dot">.</span><span class="tail" aria-hidden="true">ro<span class="dot">.</span></span></span></span>
-    </a>
-    <nav class="nav" aria-label="Huvudmeny">
-      <a class="opt opt2" href="#soker">Söker jobb</a>
-      <a class="opt opt2" href="#rekryterar">Rekryterar</a>
-      <a class="opt2" href="#priser">Priser</a>
-      <a class="opt2" href="#vi">Vi</a>
-      <a class="navcta" href="https://app.hiro.se/">Öppna Hiro</a>
-    </nav>
-  </header>
-
-  <h1 class="slogan"><span class="sa"><span class="l1">Jobb, när</span> <span class="l2">båda vill.</span></span><span class="sb" aria-hidden="true"><span class="l1">Jobb, när</span> <span class="l2">båda vill.</span></span></h1>
-
-  <p class="sr">En jobbsökare säger ja till ett jobb, rekryteraren säger ja tillbaka, och chatten öppnas.</p>
-
-  <div class="deck-h l" aria-hidden="true">
-    <div class="back"><i class="a"></i><i class="b"></i><i class="c"></i></div>
-    <div class="card hc l" id="hero-l">
-      <div class="cover c2" id="hero-cover"><span class="plate"><span data-h="job.initial">L</span></span></div>
-      <div class="cbody">
-        <div class="ct"><span data-h="job.title">Redovisningsekonom</span></div>
-        <div class="cs"><span data-h="job.company">Lindqvist &amp; Berg Revision</span></div>
-        <div class="chips"><span class="chip"><span data-h="job.place">Solna</span></span><span class="chip"><span data-h="job.pay">38–44 000 kr</span></span><span class="chip"><span data-h="job.form">Hybrid</span></span></div>
-        <div class="why">Därför visas det: <span data-h="job.why">bokslut och fem års erfarenhet</span></div>
+  <div class="layer uv">
+    <div class="nav">
+      <a class="brand" href="#top" aria-label="Hiro, till toppen">Hiro.</a>
+      <div class="links" aria-hidden="true">
+        <a class="wide" tabindex="-1" href="#soker">Söker jobb</a>
+        <a class="wide" tabindex="-1" href="#rekryterar">Rekryterar</a>
+        <a class="wide" tabindex="-1" href="#priser">Priser</a>
+        <a class="wide" tabindex="-1" href="#vi">Vi</a>
+        <a class="btn white small" tabindex="-1" href="https://app.hiro.se/">Öppna Hiro</a>
       </div>
-      <div class="stamp yes">Ja</div>
     </div>
+    <div class="slogan" aria-hidden="true">Jobb, när båda vill.</div>
+    <div class="side left"><p>Du swipar jobb.</p><a class="btn white" href="https://app.hiro.se/registrera/jobbsokare">Jag söker jobb</a></div>
+    <div class="side right" aria-hidden="true"><p>Du swipar kandidater.</p><a class="btn white" tabindex="-1" href="https://app.hiro.se/registrera/rekryterare">Jag rekryterar</a></div>
   </div>
 
-  <div class="deck-h r" aria-hidden="true">
-    <div class="back"><i class="a"></i><i class="b"></i><i class="c"></i></div>
-    <div class="card hc r cand">
-      <div class="cover c1"><span class="avatar"><span data-h="cand.initials">SL</span></span></div>
-      <div class="cbody">
-        <div class="ct"><span data-h="cand.name">Sara L.</span></div>
-        <div class="cs"><span data-h="cand.role">Redovisningsekonom i fem år</span></div>
-        <div class="chips"><span class="chip"><span data-h="cand.place">Solna</span></span><span class="chip"><span data-h="cand.skill">Bokslut</span></span></div>
-        <div class="liked"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.8-4.7-9.4-9.5C1.5 7.6 3.6 4.5 7 4.5c2 0 3.3 1 5 2.8 1.7-1.8 3-2.8 5-2.8 3.4 0 5.5 3.1 4.4 6.5-1.6 4.8-9.4 9.5-9.4 9.5z"></path></svg>Sa ja till er annons</div>
-      </div>
-      <div class="stamp yes">Ja</div>
-    </div>
+  <div class="deck" id="deck">
+    <div class="card back" aria-hidden="true"><div class="letter"></div><div class="info"><p class="title"></p><p class="where"></p><p class="pay"></p></div></div>
+    <div class="card front"><div class="letter" aria-hidden="true">N</div><div class="info"><h2 class="title">Elektriker</h2><p class="where">Norrvik El, Upplands Väsby</p><p class="pay">36–41 000 kr</p></div></div>
   </div>
-
-  <div class="mpill" aria-hidden="true">Ni matchade!</div>
-  <div class="burst" aria-hidden="true">
-    <span class="ray" style="transform: rotate(0deg)"><i class="spk c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(36deg)"><i class="spk near c2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(72deg)"><i class="spk c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(108deg)"><i class="spk near c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(144deg)"><i class="spk c2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(180deg)"><i class="spk near c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(216deg)"><i class="spk c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(252deg)"><i class="spk near c2"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(288deg)"><i class="spk c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-    <span class="ray" style="transform: rotate(324deg)"><i class="spk near c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
+  <div class="answer" id="answer">
+    <button type="button" class="round" id="say-no" aria-label="Nej"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <button type="button" class="round yes" id="say-yes" aria-label="Ja"><svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.8-4.7-9.4-9.5C1.5 7.6 3.6 4.5 7 4.5c2 0 3.3 1 5 2.8 1.7-1.8 3-2.8 5-2.8 3.4 0 5.5 3.1 4.4 6.5-1.6 4.8-9.4 9.5-9.4 9.5z"/></svg></button>
   </div>
-  <div class="bub b1" aria-hidden="true"><span data-h="chat1">Hej Sara! Har du tid för ett samtal på torsdag?</span></div>
-  <div class="bub b2" aria-hidden="true"><span data-h="chat2">Gärna. Efter lunch passar bra.</span></div>
-
-  <div class="side l">
-    <p>Du swipar jobb.</p>
-    <a class="cta ind" href="https://app.hiro.se/registrera/jobbsokare">Jag söker jobb</a>
-  </div>
-  <div class="side r">
-    <p>Du swipar kandidater.</p>
-    <a class="cta lt" href="https://app.hiro.se/registrera/rekryterare">Jag rekryterar</a>
+  <div class="match" id="match" hidden>
+    <h2 class="pop" id="match-title" tabindex="-1"></h2>
+    <p class="pop bubble" id="match-hello"></p>
+    <div class="pop row"><a class="btn white" href="https://app.hiro.se/registrera/jobbsokare">Skapa konto</a><button type="button" class="btn line" id="go-on">Swipa vidare</button></div>
   </div>
 </section>
 
-<section class="sec lav" id="soker" aria-labelledby="soker-h">
-  <div class="fl la" style="width: 900px; height: 700px; left: -300px; top: -200px" aria-hidden="true"></div>
-  <div class="fl lb" style="width: 800px; height: 640px; right: -260px; bottom: -220px" aria-hidden="true"></div>
-  <div class="fl lc" style="width: 600px; height: 500px; left: 30%; top: 30%" aria-hidden="true"></div>
-  <svg class="grain" aria-hidden="true"><rect width="100%" height="100%" filter="url(#hiroGrain)"></rect></svg>
-  <div class="wrap two">
-    <div>
-      <h2 class="h2" id="soker-h">Swipa några.</h2>
-      <p class="lead">Höger för ja, vänster för nej. Säger arbetsgivaren också ja öppnas chatten.</p>
-      <button class="more" type="button" aria-expanded="false" aria-controls="soker-mer" data-more><span class="pm" aria-hidden="true"></span><span class="lbl">Så funkar det för dig</span></button>
-      <div id="soker-mer" hidden>
-                  <div class="reveal">
-            <ol class="steps">
-              <li><span><b>Skapa en profil.</b> Eller ladda upp ditt CV, så fyller Hiro i den åt dig.</span></li>
-              <li><span><b>Swipa jobb.</b> Du ser alltid varför ett jobb visas: kompetens, ort, lön och om det går att jobba på distans.</span></li>
-              <li><span><b>Säger båda ja öppnas chatten.</b> Innan dess kan ingen skriva till dig.</span></li>
-            </ol>
-            <p class="fine">Att söka jobb på Hiro kostar ingenting.</p>
-          </div>
-      </div>
-    </div>
-    <div class="play">
-      <div class="deck" id="deck">
-                <div class="endp reveal" id="endp" hidden>
-            <h3>Det var alla.</h3>
-            <p>De riktiga annonserna finns i appen.</p>
-            <a class="cta ind" href="https://app.hiro.se/">Öppna Hiro</a>
-            <button class="cta plain" type="button" id="restart">Börja om</button>
-          </div>
-        <div class="mover" id="match" role="dialog" aria-label="Ni matchade" hidden>
-            <div class="burst2" aria-hidden="true">
-              <span class="ray" style="transform: rotate(0deg)"><i class="spk c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(45deg)"><i class="spk near c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(90deg)"><i class="spk c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(135deg)"><i class="spk near c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(180deg)"><i class="spk c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(225deg)"><i class="spk near c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(270deg)"><i class="spk c1"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-              <span class="ray" style="transform: rotate(315deg)"><i class="spk near c3"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 1.5c.7 5.2 4.3 8.8 9.5 9.5-5.2.7-8.8 4.3-9.5 9.5-.7-5.2-4.3-8.8-9.5-9.5 5.2-.7 8.8-4.3 9.5-9.5z"></path></svg></i></span>
-            </div>
-            <div class="mpair" aria-hidden="true"><span class="you">Du</span><span class="co" id="m-ini"></span></div>
-            <h3>Ni matchade!</h3>
-            <p><span id="m-co"></span> sa också ja. Nu kan ni prata.</p>
-            <div class="mbtns">
-              <a class="cta uv" href="https://app.hiro.se/registrera/jobbsokare">Skapa konto</a>
-              <button class="cta plain" type="button" id="m-close">Fortsätt swipa</button>
-            </div>
-          </div>
-        <div class="toast" id="toast" role="status" hidden></div>
-      </div>
-      <div class="acts">
-        <button class="act no" type="button" aria-label="Nej" id="say-no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
-        <button class="act yes" type="button" aria-label="Ja" id="say-yes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.8-4.7-9.4-9.5C1.5 7.6 3.6 4.5 7 4.5c2 0 3.3 1 5 2.8 1.7-1.8 3-2.8 5-2.8 3.4 0 5.5 3.1 4.4 6.5-1.6 4.8-9.4 9.5-9.4 9.5z"></path></svg></button>
-      </div>
+<section class="app" id="soker" aria-label="För dig som söker jobb">
+  <div class="steps wrap">
+    <div><button type="button" class="step" aria-expanded="false" aria-controls="steg-0">Profil</button><p id="steg-0" hidden>Ladda upp ditt CV så fyller Hiro i profilen åt dig. Du bestämmer själv vad som syns.</p></div>
+    <div><button type="button" class="step" aria-expanded="true" aria-controls="steg-1">Swipa</button><p id="steg-1">Höger för ja, vänster för nej. På kortet ser du hur många av kraven du redan uppfyller.</p></div>
+    <div><button type="button" class="step" aria-expanded="false" aria-controls="steg-2">Kolla</button><p id="steg-2" hidden>Ort, omfattning och krav, ett tryck bort. Saknas lönen får du en uppskattning ur SCB:s statistik.</p></div>
+    <div><button type="button" class="step" aria-expanded="false" aria-controls="steg-3">Prata</button><p id="steg-3" hidden>Chatten öppnas när båda sagt ja. Innan dess kan ingen skriva till dig.</p></div>
+  </div>
+  <div class="screen">
+    <div class="phone">
+      <img src="assets/app-profil.webp" width="760" height="1615" loading="lazy" alt="Skärmbild ur appen: profilen">
+      <img class="on" src="assets/app-swipa.webp" width="760" height="1615" alt="Skärmbild ur appen: ett jobbkort med knappar för nej, ja och spara">
+      <img src="assets/app-annons.webp" width="760" height="1615" loading="lazy" alt="Skärmbild ur appen: hela annonsen med ort, omfattning, lön och krav">
+      <img src="assets/app-chatt.webp" width="760" height="1615" loading="lazy" alt="Skärmbild ur appen: chatten efter en matchning">
     </div>
   </div>
 </section>
 
-<section class="sec ind rek" id="rekryterar" aria-labelledby="rek-h">
-  <div class="fl ia" style="width: 1000px; height: 800px; right: -300px; top: -300px" aria-hidden="true"></div>
-  <div class="fl ib" style="width: 900px; height: 700px; left: -300px; bottom: -300px" aria-hidden="true"></div>
-  <div class="wrap two">
-    <div>
-      <h2 class="h2" id="rek-h">Prata bara med dem som redan sagt ja.</h2>
-      <p class="lead">Ingen hög med ansökningar att sålla i. Bara kandidater som vill jobba hos er.</p>
-      <button class="more" type="button" aria-expanded="false" aria-controls="rek-mer" data-more><span class="pm" aria-hidden="true"></span><span class="lbl">Så funkar det för er</span></button>
-      <div id="rek-mer" hidden>
-                  <div class="reveal">
-            <ol class="steps">
-              <li><span><b>Lägg upp en annons.</b> Eller importera en som redan ligger ute.</span></li>
-              <li><span><b>Se vilka som sagt ja.</b> Ja-listan visar vilka de är och varför de passar.</span></li>
-              <li><span><b>Säg ja tillbaka.</b> Då öppnas chatten, och ni kan boka ett möte direkt därifrån.</span></li>
-            </ol>
-          </div>
-      </div>
-    </div>
-    <div class="panelcol">
-      <div class="panel">
-        <div class="phead">
-          <div><div class="ptitle">Redovisningsekonom</div><div class="psub">Lindqvist &amp; Berg Revision, Solna</div></div>
-        </div>
-        <div class="stats">
-          <div class="stat"><span class="num n1" aria-hidden="true"></span><span class="sr">120</span><span class="lb">har sett annonsen</span></div>
-          <div class="stat"><span class="num n2" aria-hidden="true"></span><span class="sr">46</span><span class="lb">har sagt ja</span></div>
-          <div class="stat"><span class="num n3" aria-hidden="true"></span><span class="sr">18</span><span class="lb">matchningar</span></div>
-          <div class="stat"><span class="num n4" aria-hidden="true"></span><span class="sr">6</span><span class="lb">intervjuer</span></div>
-        </div>
-        <p class="plabel"><b style="color: #2a17c4">Ja-listan</b>, alla som sagt ja till annonsen</p>
-        <div class="plist">
-          <div class="prow">
-              <span class="pav" aria-hidden="true">SL</span>
-              <div class="pinfo"><div class="pname">Sara L.</div><div class="prole">Redovisningsekonom i fem år, Solna</div></div>
-              <div class="pbtns"><button class="mini no" type="button" aria-label="Nej till Sara L." data-person="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><button class="mini yes" type="button" aria-label="Ja till Sara L." data-person="yes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.8-4.7-9.4-9.5C1.5 7.6 3.6 4.5 7 4.5c2 0 3.3 1 5 2.8 1.7-1.8 3-2.8 5-2.8 3.4 0 5.5 3.1 4.4 6.5-1.6 4.8-9.4 9.5-9.4 9.5z"></path></svg></button></div>
-            </div>
-            <div class="prow">
-              <span class="pav" aria-hidden="true">JP</span>
-              <div class="pinfo"><div class="pname">Johan P.</div><div class="prole">Civilekonom, kan börja direkt</div></div>
-              <div class="pbtns"><button class="mini no" type="button" aria-label="Nej till Johan P." data-person="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><button class="mini yes" type="button" aria-label="Ja till Johan P." data-person="yes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.8-4.7-9.4-9.5C1.5 7.6 3.6 4.5 7 4.5c2 0 3.3 1 5 2.8 1.7-1.8 3-2.8 5-2.8 3.4 0 5.5 3.1 4.4 6.5-1.6 4.8-9.4 9.5-9.4 9.5z"></path></svg></button></div>
-            </div>
-            <div class="prow">
-              <span class="pav" aria-hidden="true">AH</span>
-              <div class="pinfo"><div class="pname">Amir H.</div><div class="prole">Lönekonsult, Stockholm</div></div>
-              <div class="pbtns"><button class="mini no" type="button" aria-label="Nej till Amir H." data-person="no"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button><button class="mini yes" type="button" aria-label="Ja till Amir H." data-person="yes"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.5s-7.8-4.7-9.4-9.5C1.5 7.6 3.6 4.5 7 4.5c2 0 3.3 1 5 2.8 1.7-1.8 3-2.8 5-2.8 3.4 0 5.5 3.1 4.4 6.5-1.6 4.8-9.4 9.5-9.4 9.5z"></path></svg></button></div>
-            </div>
-        </div>
-      </div>
-    </div>
-  </div>
+<section class="jobs wrap" aria-label="Vilka Hiro är för">
+  <p><span>Hiro är för</span> <a href="https://app.hiro.se/registrera/jobbsokare">elektriker</a>, <a href="https://app.hiro.se/registrera/jobbsokare">kockar</a>, <a href="https://app.hiro.se/registrera/jobbsokare">lagerarbetare</a>, <a href="https://app.hiro.se/registrera/jobbsokare">undersköterskor</a>, <a href="https://app.hiro.se/registrera/jobbsokare">chaufförer</a>, <a href="https://app.hiro.se/registrera/jobbsokare">redovisningsekonomer</a>, <a href="https://app.hiro.se/registrera/jobbsokare">butikssäljare</a>, <a href="https://app.hiro.se/registrera/jobbsokare">snickare</a>, <a href="https://app.hiro.se/registrera/jobbsokare">utvecklare</a>, <a href="https://app.hiro.se/registrera/jobbsokare">städare</a>, <a href="https://app.hiro.se/registrera/jobbsokare">controllers</a> och <a href="https://app.hiro.se/registrera/jobbsokare">lärare</a>.</p>
 </section>
 
-<section class="sec lav" id="priser" aria-labelledby="pris-h">
-  <div class="fl lb" style="width: 900px; height: 700px; left: -320px; top: -180px" aria-hidden="true"></div>
-  <div class="fl la" style="width: 1000px; height: 700px; right: -360px; bottom: -260px" aria-hidden="true"></div>
-  <svg class="grain" aria-hidden="true"><rect width="100%" height="100%" filter="url(#hiroGrain)"></rect></svg>
-  <div class="wrap center">
-    <h2 class="h2" id="pris-h">Matchningen är gratis. Alltid.</h2>
-    <div class="seg" role="group" aria-label="Visa priser för">
-      <span class="thumb" aria-hidden="true"></span>
-      <button type="button" aria-pressed="true" data-side="rek">Jag rekryterar</button>
-      <button type="button" aria-pressed="false" data-side="sok">Jag söker jobb</button>
-    </div>
-
-    <div class="price reveal" id="price-rek">
-        <div class="ptop">
-          <div>
-            <div class="roll pname-r" aria-hidden="true"><div class="strip" style="transform: translateY(0%)"><span>Gratis</span><span>Pro</span><span>Business</span><span>Enterprise</span></div></div>
-            <div class="pline" id="p-line">Upp till 6 annonser, Ja-listan och grundsiffror.</div>
+<section class="list wrap" id="rekryterar" aria-labelledby="list-h">
+  <h2 class="list-name" id="list-h">Ja-listan</h2>
+  <div class="list-intro">
+    <p class="big">Prata bara med dem som redan sagt ja till att jobba hos er.</p>
+    <p>Alla som swipat ja till annonsen hamnar här, med den som passar bäst överst. Hiro läser profilen, CV:t och intervjun mot era krav och visar var svaret finns, så att ni slipper leta.</p>
+  </div>
+  <div class="numbers" aria-live="polite">
+    <p><b>212</b> <span>har sett annonsen</span></p>
+    <p><b>5</b> <span>har sagt ja</span></p>
+    <p><b id="n-match">0</b> <span id="n-match-l">matchningar</span></p>
+    <p><b id="n-int">0</b> <span id="n-int-l">intervjuer bokade</span></p>
+  </div>
+  <div class="reqs" role="group" aria-label="Filtrera på krav">
+    <p><strong>Redovisningsekonom, Solna.</strong> Vad måste de kunna?</p>
+    <button type="button" class="req" aria-pressed="false">Bokslut</button>
+    <button type="button" class="req" aria-pressed="false">Moms</button>
+    <button type="button" class="req" aria-pressed="false">Årsredovisning</button>
+    <button type="button" class="req" aria-pressed="false">Fortnox</button>
+    <button type="button" class="req" aria-pressed="false">Löner</button>
+    <button type="button" class="req" aria-pressed="false">Excel</button>
+  </div>
+  <div class="people" id="people">
+    <article class="person open" data-met="Bokslut,Moms,Årsredovisning,Fortnox,Löner,Excel">
+      <button type="button" class="row-btn wrap" aria-expanded="true" aria-controls="person-0">
+        <span class="face-dot" aria-hidden="true" style="background: #f6cd85">SL</span>
+        <span class="who">Sara L.</span>
+        <span class="role">Redovisningsekonom i fem år, Solna</span>
+        <span class="state">6 av 6 krav</span>
+        <span class="score">94 %<i style="--p: 94%"></i></span>
+      </button>
+      <div class="detail wrap" id="person-0">
+        <div><p class="percent">94<small>%</small></p><p>matchar annonsen, utifrån yrke, kompetenser, ort och önskemål.</p></div>
+        <ul class="met">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Bokslut<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Moms<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Årsredovisning<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Fortnox<span>i profilen</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Löner<span>från intervjun</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel<span>i profilen</span></li>
+        </ul>
+        <div>
+          <div class="ask">
+            <p>Har skött bokföringen åt tolv småbolag på byrå. Vill närmare ett bolag i taget, och gärna cykla till jobbet.</p>
+            <div class="row"><button type="button" class="btn do-match">Matcha</button><button type="button" class="btn grey do-skip">Hoppa över</button></div>
+            <p>Sara har redan sagt ja. Matchar ni kan ni chatta direkt.</p>
           </div>
-          <div>
-            <div class="roll pbig" aria-hidden="true"><div class="strip" style="transform: translateY(0%)"><span>0 kr</span><span>499 kr</span><span>999 kr</span><span>Offert</span></div></div>
-            <div class="pper" id="p-per">för alltid</div>
+          <div class="matched" hidden>
+            <p class="yay pop">Ni matchade!</p>
+            <p class="q">Er fråga: Vilka bokslut har du gjort på egen hand?</p>
+            <p class="a">Årsbokslut för åtta aktiebolag, från avstämning till färdig årsredovisning.</p>
+            <button type="button" class="btn book">Boka intervju</button>
+            <p class="booked" tabindex="-1" hidden>Intervjun är bokad. Lycka till!</p>
           </div>
         </div>
-        <p class="sr" aria-live="polite" id="p-sr">Gratis, 0 kr, för alltid.</p>
-        <div class="slider">
-          <div class="slabel"><label for="annonser">Hur många annonser vill ni swipa kandidater på?</label><span class="sval" id="ads-label">6 annonser</span></div>
-          <input class="range" id="annonser" type="range" min="1" max="60" step="1" value="6" style="background: linear-gradient(90deg, #6b4dff 0 8.47%, #ddd3ff 8.47% 100%) center / 100% 8px no-repeat">
-          <div class="ticks" aria-hidden="true"><span style="left: 8.47%">6</span><span style="left: 32.2%">20</span><span style="left: 83.05%">50</span></div>
-        </div>
-        <div class="pfoot">
-          <p>Hela teamet ingår. Inget kort för att börja.</p>
-          <a class="cta ind" href="https://app.hiro.se/registrera/rekryterare">Kom igång</a>
-        </div>
-        <button class="more" type="button" aria-expanded="false" aria-controls="cmp-mer" data-more style="margin-top: 14px; color: #2a17c4"><span class="pm" aria-hidden="true"></span><span class="lbl">Jämför nivåerna</span></button>
-        <div id="cmp-mer" hidden>
-                      <div class="reveal">
-              <div class="cmpw">
-                <table class="cmp">
-                  <thead><tr><th scope="col"><span class="sr">Nivå</span></th><th scope="col">Gratis</th><th scope="col">Pro</th><th scope="col">Business</th><th scope="col">Enterprise</th></tr></thead>
-                  <tbody>
-                    <tr><th scope="row">Pris per månad</th><td>0 kr</td><td>499 kr</td><td>999 kr</td><td>Offert</td></tr>
-                    <tr><th scope="row">Annonser att swipa kandidater på</th><td>6</td><td>20</td><td>50</td><td>Fler än 50</td></tr>
-                    <tr><th scope="row">Ja-listan</th><td>Ja</td><td>Ja</td><td>Ja</td><td>Ja</td></tr>
-                    <tr><th scope="row">Användare</th><td>Hela teamet</td><td>Hela teamet</td><td>Hela teamet</td><td>Hela teamet</td></tr>
-                    <tr><th scope="row">Dashboard</th><td>Grundsiffror</td><td>Mer data och insikter</td><td>Som Pro, plus export</td><td>Som Business</td></tr>
-                  </tbody>
-                </table>
-              </div>
-              <p class="boost">Priset gäller per bolag, och hela teamet ingår på alla nivåer. Vill ni synas för fler kan ni boosta en annons: ni väljer budget per dag och antal dagar, betalar bara för visningar som blivit av, och annonsen visas bara för kandidater som redan passar.</p>
-            </div>
+      </div>
+    </article>
+    <article class="person" data-met="Bokslut,Moms,Årsredovisning,Fortnox,Excel">
+      <button type="button" class="row-btn wrap" aria-expanded="false" aria-controls="person-1">
+        <span class="face-dot" aria-hidden="true" style="background: #8ce6b8">MR</span>
+        <span class="who">Mina R.</span>
+        <span class="role">Redovisningskonsult på byrå, Sundbyberg</span>
+        <span class="state">5 av 6 krav</span>
+        <span class="score">86 %<i style="--p: 86%"></i></span>
+      </button>
+      <div class="detail wrap" id="person-1" hidden>
+        <div><p class="percent">86<small>%</small></p><p>matchar annonsen, utifrån yrke, kompetenser, ort och önskemål.</p></div>
+        <ul class="met">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Bokslut<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Moms<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Årsredovisning<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Fortnox<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel<span>från intervjun</span></li>
+        </ul>
+        <div>
+          <div class="ask">
+            <p>Fyra år på byrå med kunder inom bygg och restaurang. Söker en fast plats i ett mindre team.</p>
+            <div class="row"><button type="button" class="btn do-match">Matcha</button><button type="button" class="btn grey do-skip">Hoppa över</button></div>
+            <p>Mina har redan sagt ja. Matchar ni kan ni chatta direkt.</p>
+          </div>
+          <div class="matched" hidden>
+            <p class="yay pop">Ni matchade!</p>
+            <p class="q">Er fråga: Vilka bokslut har du gjort på egen hand?</p>
+            <p class="a">Alla månadsbokslut för mina kunder, och årsbokslut för de fem minsta.</p>
+            <button type="button" class="btn book">Boka intervju</button>
+            <p class="booked" tabindex="-1" hidden>Intervjun är bokad. Lycka till!</p>
+          </div>
         </div>
       </div>
-
-    <div class="sokp reveal" id="price-sok" hidden>
-        <div class="tier free">
-          <div class="tn">Gratis</div>
-          <div class="tp">0 kr</div>
-          <p>Swipa, matcha och chatta. Det kostar aldrig något.</p>
-        </div>
-        <div class="tier plus">
-          <span class="soon">Kommer snart</span>
-          <div class="tn">Plus</div>
-          <div class="tp">79 kr i månaden</div>
-          <p>Insikter och data som gör det lättare att landa drömjobbet.</p>
-          <p class="small">Till exempel vilka roller du sticker ut för, och om rekryterare för en viss roll stannar extra länge på din profil.</p>
+    </article>
+    <article class="person" data-met="Bokslut,Moms,Årsredovisning,Excel">
+      <button type="button" class="row-btn wrap" aria-expanded="false" aria-controls="person-2">
+        <span class="face-dot" aria-hidden="true" style="background: #8cc7ff">JP</span>
+        <span class="who">Johan P.</span>
+        <span class="role">Civilekonom, kan börja direkt</span>
+        <span class="state">4 av 6 krav</span>
+        <span class="score">79 %<i style="--p: 79%"></i></span>
+      </button>
+      <div class="detail wrap" id="person-2" hidden>
+        <div><p class="percent">79<small>%</small></p><p>matchar annonsen, utifrån yrke, kompetenser, ort och önskemål.</p></div>
+        <ul class="met">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Bokslut<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Moms<span>i profilen</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Årsredovisning<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel<span>ur CV:t</span></li>
+        </ul>
+        <div>
+          <div class="ask">
+            <p>Klar med examen och ett år som vikarie på en ekonomiavdelning. Kan börja redan nästa vecka.</p>
+            <div class="row"><button type="button" class="btn do-match">Matcha</button><button type="button" class="btn grey do-skip">Hoppa över</button></div>
+            <p>Johan har redan sagt ja. Matchar ni kan ni chatta direkt.</p>
+          </div>
+          <div class="matched" hidden>
+            <p class="yay pop">Ni matchade!</p>
+            <p class="q">Er fråga: Vilka bokslut har du gjort på egen hand?</p>
+            <p class="a">Månadsbokslut själv i ett halvår. Årsbokslut har jag gjort ihop med en kollega.</p>
+            <button type="button" class="btn book">Boka intervju</button>
+            <p class="booked" tabindex="-1" hidden>Intervjun är bokad. Lycka till!</p>
+          </div>
         </div>
       </div>
+    </article>
+    <article class="person" data-met="Moms,Fortnox,Löner,Excel">
+      <button type="button" class="row-btn wrap" aria-expanded="false" aria-controls="person-3">
+        <span class="face-dot" aria-hidden="true" style="background: #f6a3c0">AH</span>
+        <span class="who">Amir H.</span>
+        <span class="role">Lönekonsult i Stockholm, vill byta spår</span>
+        <span class="state">4 av 6 krav</span>
+        <span class="score">66 %<i style="--p: 66%"></i></span>
+      </button>
+      <div class="detail wrap" id="person-3" hidden>
+        <div><p class="percent">66<small>%</small></p><p>matchar annonsen, utifrån yrke, kompetenser, ort och önskemål.</p></div>
+        <ul class="met">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Moms<span>från intervjun</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Fortnox<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Löner<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel<span>i profilen</span></li>
+        </ul>
+        <div>
+          <div class="ask">
+            <p>Sex år med löner för bolag upp till 200 anställda. Läser bokslut på kvällarna för att bredda sig.</p>
+            <div class="row"><button type="button" class="btn do-match">Matcha</button><button type="button" class="btn grey do-skip">Hoppa över</button></div>
+            <p>Amir har redan sagt ja. Matchar ni kan ni chatta direkt.</p>
+          </div>
+          <div class="matched" hidden>
+            <p class="yay pop">Ni matchade!</p>
+            <p class="q">Er fråga: Vilka bokslut har du gjort på egen hand?</p>
+            <p class="a">Inga helt själv än, men jag stämmer av lönekontona inför varje bokslut.</p>
+            <button type="button" class="btn book">Boka intervju</button>
+            <p class="booked" tabindex="-1" hidden>Intervjun är bokad. Lycka till!</p>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="person" data-met="Moms,Fortnox,Excel">
+      <button type="button" class="row-btn wrap" aria-expanded="false" aria-controls="person-4">
+        <span class="face-dot" aria-hidden="true" style="background: #86d6d0">LS</span>
+        <span class="who">Linnéa S.</span>
+        <span class="role">Ekonomiassistent, läser klart i juni</span>
+        <span class="state">3 av 6 krav</span>
+        <span class="score">54 %<i style="--p: 54%"></i></span>
+      </button>
+      <div class="detail wrap" id="person-4" hidden>
+        <div><p class="percent">54<small>%</small></p><p>matchar annonsen, utifrån yrke, kompetenser, ort och önskemål.</p></div>
+        <ul class="met">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Moms<span>i profilen</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Fortnox<span>ur CV:t</span></li>
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="12" fill="#8ce6b8"/><path d="M7 12.4l3.4 3.4L17.2 9" fill="none" stroke="#17104f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Excel<span>i profilen</span></li>
+        </ul>
+        <div>
+          <div class="ask">
+            <p>Jobbar extra med fakturor och avstämningar medan hon pluggar. Vill in på heltid i sommar.</p>
+            <div class="row"><button type="button" class="btn do-match">Matcha</button><button type="button" class="btn grey do-skip">Hoppa över</button></div>
+            <p>Linnéa har redan sagt ja. Matchar ni kan ni chatta direkt.</p>
+          </div>
+          <div class="matched" hidden>
+            <p class="yay pop">Ni matchade!</p>
+            <p class="q">Er fråga: Vilka bokslut har du gjort på egen hand?</p>
+            <p class="a">Jag har förberett underlag till bokslut, men inte gjort ett eget än.</p>
+            <button type="button" class="btn book">Boka intervju</button>
+            <p class="booked" tabindex="-1" hidden>Intervjun är bokad. Lycka till!</p>
+          </div>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div role="status">
+    <p class="note" id="removed" hidden>Kandidaten togs bort. <button type="button" class="undo" id="undo">Ångra</button></p>
+    <p class="note" id="empty" hidden><span id="empty-text"></span> <button type="button" class="undo" id="show-all">Visa alla</button></p>
+  </div>
+  <div class="list-end">
+    <p>Personerna, siffrorna och annonserna på sidan är påhittade, men listan fungerar så här på riktigt.</p>
+    <a class="btn white" href="https://app.hiro.se/registrera/rekryterare">Lägg upp en annons</a>
   </div>
 </section>
 
-<section class="sec ind" id="vi" aria-labelledby="vi-h">
-  <div class="fl ia" style="width: 900px; height: 700px; left: -320px; top: -260px" aria-hidden="true"></div>
-  <div class="fl ib" style="width: 900px; height: 700px; right: -260px; bottom: -300px" aria-hidden="true"></div>
-  <div class="wrap vi-wrap">
-    <div>
-      <h2 class="h2" id="vi-h">Byggt i Sverige.</h2>
-      <p class="lead">Hiro Group AB är ett litet bolag. Mejlar du oss hamnar det hos grundaren.</p>
-      <div class="founder"><img src="assets/baltzar.jpg" alt="" width="288" height="288"><div><div class="fname">Baltzar Mattsson Rimhagen, grundare</div><a class="mail" href="mailto:baltzar@hiro.se">baltzar@hiro.se</a></div></div>
-      <div class="morelist">
-        <button class="more" type="button" aria-expanded="false" aria-controls="vi-why" data-more><span class="pm" aria-hidden="true"></span><span class="lbl">Varför Hiro finns</span></button>
-        <div id="vi-why" hidden>
-                      <p class="story reveal">Att söka jobb har länge betytt att skicka ett CV och vänta. Att rekrytera har betytt att sålla i högar av ansökningar från folk man sedan aldrig hör av sig till. Hiro vänder på ordningen: först ett ja från båda, sedan ett samtal.</p>
-        </div>
-        <button class="more" type="button" aria-expanded="false" aria-controls="vi-never" data-more><span class="pm" aria-hidden="true"></span><span class="lbl">Det här gör vi aldrig</span></button>
-        <div id="vi-never" hidden>
-                      <ul class="never reveal">
-              <li>Låter någon kontakta dig innan ni matchat.</li>
-              <li>Säljer eller delar din data.</li>
-              <li>Lagrar personuppgifter utanför EU.</li>
-              <li>Hittar på profiler eller jobb.</li>
-              <li>Gör det svårt att gå. Raderar du kontot är allt borta.</li>
-            </ul>
-        </div>
-      </div>
-    </div>
+<section class="price wrap" id="priser" aria-labelledby="price-h">
+  <div class="split">
+    <h2 class="head" id="price-h">Matchningen är gratis. Alltid.</h2>
+    <p class="lead">Dra för att se vad det kostar när ni har fler annonser ute samtidigt. Hela teamet ingår, hur många ni än är.</p>
+  </div>
+  <div class="price-row">
+    <p class="sum" id="p-sum" aria-hidden="true">0 kr</p>
+    <div class="plan"><p class="ads" id="p-ads">6 annonser</p><p id="p-plan">Gratis, för alltid.</p><p id="p-gets">Ja-listan och grundsiffror ingår.</p></div>
+  </div>
+  <div class="bars" id="bars"><input id="annonser" type="range" min="1" max="60" step="1" value="6" aria-label="Antal annonser" aria-valuetext="6 annonser, Gratis, 0 kr"></div>
+  <div class="list-end">
+    <p>Söker du jobb kostar Hiro ingenting. Senare kommer Plus för 79 kr i månaden, med insikter om hur din profil tas emot. Matchningen och chatten är gratis även då.</p>
+    <a class="btn" href="https://app.hiro.se/registrera/rekryterare">Kom igång gratis</a>
   </div>
 </section>
 
-<section class="end live" aria-label="Kom igång">
-  <div class="half l live" aria-hidden="true">
-    <div class="fl la d1" style="width: 90%; height: 80%; left: -20%; top: -10%"></div>
-    <div class="fl lb d2" style="width: 80%; height: 70%; right: -30%; bottom: -20%"></div>
-    <svg class="grain"><rect width="100%" height="100%" filter="url(#hiroGrain)"></rect></svg>
+<section class="us" id="vi" aria-labelledby="vi-h">
+  <div class="face"><img src="assets/baltzar.jpg" width="400" height="400" loading="lazy" alt="Baltzar Mattsson Rimhagen, grundare av Hiro"></div>
+  <div class="wrap about">
+    <h2 class="head" id="vi-h">Hiro byggs i Sverige, mest på nätterna.</h2>
+    <p>Jag heter Baltzar. Jag tyckte att det var konstigt att man skickar ett CV och sedan bara väntar, så på Hiro säger båda ja först och pratar sedan. Mejlar du oss hamnar det hos mig.</p>
+    <p class="mail"><a href="mailto:baltzar@hiro.se">baltzar@hiro.se</a></p>
+    <h3>Det här gör vi aldrig</h3>
+    <ul>
+      <li>Låter någon kontakta dig innan ni matchat.</li>
+      <li>Säljer eller delar din data.</li>
+      <li>Lagrar personuppgifter utanför EU.</li>
+      <li>Gör det svårt att gå. Raderar du kontot är allt borta.</li>
+    </ul>
   </div>
-  <div class="half r live" aria-hidden="true">
-    <div class="fl ia d2" style="width: 90%; height: 80%; left: -30%; bottom: -20%"></div>
-    <div class="fl ib d3" style="width: 80%; height: 70%; right: -20%; top: -20%"></div>
-  </div>
-  <p class="endslo"><span class="sa">Jobb, när båda vill.</span><span class="sb" aria-hidden="true">Jobb, när båda vill.</span></p>
-  <div class="bigwm" aria-hidden="true">
-    <span class="wa"><span class="wm live">Hi<span class="ro">ro<span class="dot">.</span><span class="tail">ro<span class="dot">.</span></span></span></span></span>
-    <span class="wb"><span class="wm lt live">Hi<span class="ro">ro<span class="dot">.</span><span class="tail">ro<span class="dot">.</span></span></span></span></span>
-  </div>
-  <div class="endcta"><div class="glowwrap"><a class="glow" href="https://app.hiro.se/"><span class="ring" aria-hidden="true"></span><span class="gin">Öppna Hiro</span></a></div></div>
-  <footer class="foot">
-    <div class="fl1"><span>© 2026 Hiro Group AB</span><span>Org.nr 559603-3117</span></div>
-    <div class="fl2"><a href="mailto:baltzar@hiro.se">baltzar@hiro.se</a><a href="#integritet" data-legal="privacy">Integritet</a><a href="#villkor" data-legal="terms">Villkor</a></div>
-  </footer>
 </section>
+
+<!-- Slutet. Samma två lager som i toppen; sömmen följer muspekaren. -->
+<section class="end" id="end" aria-label="Kom igång">
+  <div class="layer">
+    <div class="wordmark" aria-hidden="true">Hiro.</div>
+    <a class="btn to-left" tabindex="-1" aria-hidden="true" href="https://app.hiro.se/registrera/jobbsokare">Jag söker jobb</a>
+    <a class="btn to-right" href="https://app.hiro.se/registrera/rekryterare">Jag rekryterar</a>
+    <div class="foot"><div aria-hidden="true"><span>© 2026 Hiro Group AB</span><span>Org.nr 559603-3117</span></div><div><a href="#integritet" data-legal="privacy">Integritet</a><a href="#villkor" data-legal="terms">Villkor</a></div></div>
+  </div>
+  <div class="layer uv">
+    <div class="wordmark" aria-hidden="true">Hiro.</div>
+    <a class="btn white to-left" href="https://app.hiro.se/registrera/jobbsokare">Jag söker jobb</a>
+    <a class="btn white to-right" tabindex="-1" aria-hidden="true" href="https://app.hiro.se/registrera/rekryterare">Jag rekryterar</a>
+    <div class="foot"><div><span>© 2026 Hiro Group AB</span><span>Org.nr 559603-3117</span></div><div aria-hidden="true"><a tabindex="-1" href="#integritet" data-legal="privacy">Integritet</a><a tabindex="-1" href="#villkor" data-legal="terms">Villkor</a></div></div>
+  </div>
+</section>
+
+</div>
 
 <dialog class="lpanel" id="legal" aria-labelledby="legal-h">
   <div class="lhead">
     <div><h2 class="lh" id="legal-h"></h2><p class="lup" id="legal-up"></p></div>
-    <button class="lclose" type="button" aria-label="Stäng" id="legal-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
+    <button class="lclose" type="button" aria-label="Stäng" id="legal-close"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </div>
   <div class="lbody" id="legal-body"></div>
 </dialog>
 
-</div>
-<script src="assets/site.js?v=2"></script>
+<script src="assets/site.js?v=3"></script>
 </body>
 </html>
